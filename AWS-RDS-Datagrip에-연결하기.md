@@ -15,6 +15,9 @@ AWS RDS Datagrip에 연결하기
 - File->New ->Data Source -> Postgresql을 선택하시면 됩니다.
 
 # 4. 데이터 소스 설정을 해줍니다.
+
+<img width="807" alt="데이터소스설정" src="https://user-images.githubusercontent.com/61309514/98680646-0c6d5580-23a5-11eb-8a64-b3a80a023c28.png">
+
 - 왼쪽에 PostgresSQL을 선택해줍니다.
 - Host에 엔드포인트를 복/붙해줍니다.엔드포인트: newsdeskdb.cgyvmtqcguei.us-east-2.rds.amazonaws.com
 - 우리 RDS의 포트는 5431입니다.
