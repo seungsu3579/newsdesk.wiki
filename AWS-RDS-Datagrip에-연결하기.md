@@ -1,3 +1,28 @@
 AWS RDS Datagrip에 연결하기
 
-/Users/jihoonan/Desktop/스크린샷 2020-11-10 오후 10.00.07.png
+# 0. AWS RDS ID, 비밀번호
+- 아이디: newsdesk
+- 비밀번호: ybigtaengineering
+
+# 1. AWS RDS 인스턴스 네트워크 스펙입니다.
+- 보안그룹에서는 모든 ip에 대해서 열어 놓았습니다.
+
+
+# 2. Datagrip을 켜줍니다.
+- Datagrip은 학생계정으로 다운받으셔서 하시면 됩니다.
+
+# 3. Datagrip에서 데이터 소스를 들어가보도록 합시다.
+- File->New ->Data Source -> Postgresql을 선택하시면 됩니다.
+
+# 4. 데이터 소스 설정을 해줍니다.
+- 왼쪽에 PostgresSQL을 선택해줍니다.
+- Host에 엔드포인트를 복/붙해줍니다.엔드포인트: newsdeskdb.cgyvmtqcguei.us-east-2.rds.amazonaws.com
+- 우리 RDS의 포트는 5431입니다.
+- Name은 newsdeskdb
+- User는 newsdesk
+- password는 ybigtaengineering 
+- 위에 다 나와 있습니다.
+- Test Connection을 눌러줍니다.
+
+# 5. Test Connection이 성공하면 ok을 눌러줍니다.
+- 연결 완료!
