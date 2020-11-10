@@ -21,9 +21,8 @@ AWS RDS Datagrip에 연결하기
 - Host에 엔드포인트를 복/붙해줍니다.(카톡방에 게시글로 올려놓음)
 - 우리 RDS의 포트는 5431입니다.
 - Name은 newsdeskdb
-- User는 newsdesk
-- password는 ybigtaengineering 
-- 위에 다 나와 있습니다.
+- user,pw는 카톡방에 있습니다.
+- url은 자동으로 만들어지니깐 건!들!지!마!세!요!
 - Test Connection을 눌러줍니다.
 
 # 5. Test Connection이 성공하면 ok을 눌러줍니다.
