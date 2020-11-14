@@ -15,11 +15,12 @@ AWS RDS Datagrip에 연결하기
 
 # 4. 데이터 소스 설정을 해줍니다.
 
-<img width="787" alt="스크린샷 2020-11-10 오후 11 09 30" src="https://user-images.githubusercontent.com/61309514/98685000-32e1bf80-23aa-11eb-940c-e97d463495f8.png">
+<img width="838" alt="스크린샷 2020-11-14 오후 11 20 12" src="https://user-images.githubusercontent.com/61309514/99149433-5326bc80-26d1-11eb-859c-5bca24538e68.png">
+
 
 - 왼쪽에 PostgresSQL을 선택해줍니다.
 - Host에 엔드포인트를 복/붙해줍니다.(카톡방에 게시글로 올려놓음)
-- 우리 RDS의 포트는 5431입니다.
+- 우리 RDS의 포트는 5432입니다.
 - Name은 newsdeskdb
 - user,pw는 카톡방에 있습니다.
 - database는 newsdesk
